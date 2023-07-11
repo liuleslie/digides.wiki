@@ -18,14 +18,14 @@
 - Pixel densities, pixel perfect graphics
 - Device-independent pixels (dp v. pt v. sp)
 
-## Tech / Hardware
+## [Tech](https://github.com/liuleslie/digides/wiki/Tech) (= incl. hardware)
 (for each: how it works (common/industry applications), luminance & color vibrance, brightness, energy consumption, limitations/constraints, common inputs/interaction modes)
 
-### LCD screens
-### LED
-- Pitch
-### Projection
-- Throw
+- LCD screens
+- LED
+  - Pitch
+- Projection
+  - Throw
 
 ## Production / Handoff
 
