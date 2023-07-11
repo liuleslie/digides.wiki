@@ -1,5 +1,5 @@
 ## General Topics
-### Color
+### [Color](https://github.com/liuleslie/digides/wiki/Color)
 - Color spaces
 - Developing accessible color palettes
 - Prototyping: low vision
