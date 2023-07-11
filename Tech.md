@@ -8,3 +8,13 @@
   - projective: a grid + separate sensor chip
 
 Sensor accuracy is more difficult as you scale up
+
+---
+---
+## ROUGH STRUC
+
+- types of interaction: touch, gesture (camera) / pose detection, pointer (mouse/remote control), 
+  - excludes mouse interactions for now; focusing on more bodily ix
+- types of tech/hardware: LCD screens, LED, Projection
+
+for each: how it works (common/industry applications), luminance & color vibrance, brightness, energy consumption, limitations/constraints (e.g. pitch, throw), common inputs/interaction modes)
