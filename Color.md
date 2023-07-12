@@ -12,6 +12,8 @@ Lab: https://graphicdesign.stackexchange.com/questions/104853/lab-color-space-in
 
 ### Color depth
 
+true color (24-bit) since 2018 is most commonly used
+
 -> gamut (print v digital color conventions)
 
 ## Developing accessible color palettes
