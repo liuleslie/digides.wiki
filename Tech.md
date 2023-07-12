@@ -3,6 +3,7 @@
 ## Interaction
 ### Touch
 **Overview**
+
 Often LCD, AMOLED, or OLED display.
 
 **Types/Methods**
@@ -12,7 +13,7 @@ Often LCD, AMOLED, or OLED display.
   - projected capacitance (PCT [t for touch] / PCAP): a grid of sensor chips
 - Surface acoustic wave (SAW): ultrasonic wave detects finger position
 
-
+///
 - Optical Imaging
   - 2 ways: 
     - hewlett packard hp-150 touch screen (smaller than minimum right now) — IR transmitters and receivers
