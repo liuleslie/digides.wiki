@@ -6,6 +6,13 @@
 
 Often LCD, AMOLED, or OLED display.
 
+Rough table:
+
+---
+<img width="999" alt="Screen Shot 2023-07-13 at 11 41 02" src="https://github.com/liuleslie/digides/assets/54601563/42a66657-bfeb-450e-9da5-e4a950458e7f">
+
+---
+
 **How It Works**
 - Resistive: sensors detect physical presses down into the screen. Only sufficient pressure required. Doesn’t support multitouch. Durable but harder to read (glare) due to several layers. Cheap but sensitive to sharp objects.
 - Capacitive: used in commercial electronics. Detects anything that conducts electricity (e.g. skin). 
