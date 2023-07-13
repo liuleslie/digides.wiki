@@ -21,12 +21,11 @@ Often LCD, AMOLED, or OLED display.
 
 ## Hardware
 
-Rough table:
-
----
-<img width="999" alt="Screen Shot 2023-07-13 at 11 41 02" src="https://github.com/liuleslie/digides/assets/54601563/42a66657-bfeb-450e-9da5-e4a950458e7f">
-
----
+| | LCD | LED | Projection |
+| -------- | --- | --- | ---------- |
+| Common IX | touch (mobile, tablet, kiosk), remote control (TV) | touch (LED wall) | remote control, gesture/pose detection |
+| Common Applications | Indoors | Outdoors | Indoors |
+| Especial Limitations | Bezel, contrast/brightness | Pixel pitch | Throw, ambient light/enviro, projector resolution, projection surface |
 
 
 ### LCD
