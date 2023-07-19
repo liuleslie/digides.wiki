@@ -1,29 +1,28 @@
-
-
 ### Analog <> Digital Units
 
 points, ems, ppi (dpi)
 
-### Device-independent pixels (dp v. pt v. sp)
-
-> (screen res v. screen dimensions) and compression (lossy, lossless)
-
-### Sampling
+### Sampling, Compression
 
 ### Raster v. vector graphics
 
-### Device-independent pixels, pixel densities, and pixel perfect graphics
+(section that redirects to vector v. bitmap fonts)
 
-**Device-independent pixels.** Because the physical size of an on-screen pixel differs depending on the display tech used, consider a "pixel" as referred to in digital design/Figma a virtual, proportional unit. This is similar to a device-independent pixel (aka density-independent pixel, dip, or dp), wherein we can define the dp-to-inch ratio. For example, Apple refers to their virtual unit as *point* and [Android's approach](https://stackoverflow.com/questions/2025282/what-is-the-difference-between-px-dip-dp-and-sp). 
+### Working in Pixels
 
-**Resolution.** The number of pixels shown on the screen, along the x and y axes. The fixed resolution of a 
+**Device-independent pixels.** Because the physical size of an on-screen pixel differs depending on the display tech used, consider a "pixel" as referred to in digital design/Figma a virtual, proportional unit. This is similar to a device-independent pixel (AKA density-independent pixel, dip, or dp), wherein we can define the dp-to-inch ratio. For example, Apple refers to their virtual unit as *point* and [Android's approach](https://stackoverflow.com/questions/2025282/what-is-the-difference-between-px-dip-dp-and-sp). 
 
-**Pixel-perfect graphics.** 
+**Resolution.** AKA display resolution. The number of pixels shown on a screen, along the x (rows) and y (columns) axes. The fixed resolution (i.e. number of physical pixels; its pixel count) of a fixed pixel display (i.e. most digital TVs) is its native resolution. Media that is not at a display's native resolution will need to be up/downsampled (i.e. resized). When used colloquially, resolution refers to the clarity/level of fidelity of visual media.
 
+As a unit, resolution (`R`) is measured in ppi (pixels per inch) (AKA dpi, dots per inch) and is calculated like so: 
 
-When the number of pixels in the image source is the same as the number  Whenever possible, use the native (physical) pixel count of the hardware to design at pixel-perfect scale.
+`R = P/U` 
+
+where `P` is the pixel count of the physical display (px), `U` is the physical length (in).
+
+**Pixel-perfect graphics.** When the pixel count in the content/digital media = the pixel count of the display. Whenever possible, use the native (physical) pixel count of the hardware to design at pixel-perfect scale.
+
+**Aspect ratio.** 
 
 Sources: [1](https://en.wikipedia.org/wiki/Device-independent_pixel), [2](https://www.afterdawn.com/glossary/term.cfm/resolution)
 Also see: [1](https://www.gregoryschmidt.ca/writing/when-is-a-pixel-not-a-pixel-pixels-points-dps), [2](https://sebastien-gabriel.com/designers-guide-to-dpi/)
-
-Resolution = number of pixels on physical screen (aka pixel screen size, pixel count, or standard screen resolution pixel; the wording is vague) / physical screen size
