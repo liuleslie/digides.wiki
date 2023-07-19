@@ -1,5 +1,3 @@
-[< back to Agenda](https://github.com/liuleslie/digides/wiki/Agenda)
-
 ## Color Model and Color Spaces
 ### Color models
 RGB (additive, digital)/sRGB (standard RGB), CMYK (subtractive, print), HSL (hue/saturation/lightness, digital)
