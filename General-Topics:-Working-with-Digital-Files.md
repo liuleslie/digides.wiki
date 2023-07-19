@@ -1,15 +1,12 @@
 
-## Units
 
-### Analog <> Digital
+### Analog <> Digital Units
 
 points, ems, ppi (dpi)
 
 ### Device-independent pixels (dp v. pt v. sp)
 
-## Resolution 
-
-(screen res v. screen dimensions) and compression (lossy, lossless)
+> (screen res v. screen dimensions) and compression (lossy, lossless)
 
 ### Sampling
 
