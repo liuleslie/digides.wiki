@@ -44,7 +44,7 @@ factors: brightness (lumens/units?)
 - shape of surface
 - positioning (DMX addresses) of fixtures — order it runs in (e.g. L->R, T->B) 
 
-**Pixel Pitch.** The density of pixels (LED clusters) on an LED display. AKA dot pitch. The distance, in mm, between the centers of two adjacent pixels. The lower the pitch, the finer/sharper the image and the higher the resolution. Generally, a smaller pitch correlates to a shorter optimal viewing distance. A smaller pitch is not a universal solution, however; consider how often the activation will be interacted with and viewed from afar v. up close. 
+**Pixel Pitch.** AKA dot pitch, the distance, in mm, between the centers of two adjacent pixels. The lower the pitch, the finer/sharper the image and the higher the resolution. Generally, a smaller pitch correlates to a shorter optimal viewing distance. A smaller pitch is not a universal solution, however; consider how often the activation will be interacted with and viewed from afar v. up close. Also consider distance from grade/ground, ambient conditions, total surface area of the screen, neighboring/competing media, and brand presence.
 
 |Consideration|Units of Measurement|Description/Variables|
 |--|--|--|
