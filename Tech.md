@@ -36,23 +36,21 @@ Liquid-crystal display.
   
 
 ### LED
-factors: brightness (lumens/units?)
-
 **Pixel Mapping.** Using software to map and reply media on an array (a grid/raster) of lighting fixtures. The software sends color and intensity info to the array. Pixel mapper needs the following info:
 
 - number of fixtures in array
 - shape of surface
 - positioning (DMX addresses) of fixtures — order it runs in (e.g. L->R, T->B) 
 
-**Pixel Pitch.** AKA dot pitch, the distance, in mm, between the centers of two adjacent pixels. The lower the pitch, the finer/sharper the image and the higher the resolution. Generally, a smaller pitch correlates to a shorter optimal viewing distance. A smaller pitch is not a universal solution, however; consider how often the activation will be interacted with and viewed from afar v. up close. Also consider distance from grade/ground, ambient conditions, total surface area of the screen, neighboring/competing media, and brand presence.
+**Pixel Pitch.** AKA dot pitch, the distance, in mm, between the centers of two adjacent pixels. The lower the pitch, the finer/sharper the image and the higher the resolution. Generally, a smaller pitch correlates to a shorter optimal viewing distance. A smaller pitch is not a universal solution, however; consider how often the activation will be interacted with and viewed from afar v. up close. Also consider distance from grade/ground, ambient conditions, total surface area of the screen, neighboring/competing media, and brand presence. (Should be 1:1, square)
 
 |Consideration|Units of Measurement|Description/Variables|
 |--|--|--|
 |minimum viewing distance|**ft** (**m**)|the distance at which the content remains clear without visual distortion. `Vars:` pitch, screen size|
 |brightness (luminance)|**nits** or **candela per square meter**, cd/m^2|A measure of light emitted; screen visibility in different environments|
 |resolution (colloq.)||num pixels in display; clarity of image. full hd|
-|refresh rate|Hertz|num frames per second. you want smoother images and reduced motion blur. avoid lag.|
-|power consumption|watts|consider both average and max power consumptoin to avoid overload `vars` screen size, brightness, config|
+|refresh rate|hertz (Hz)|number of frames per second. You want smoother images and reduced motion blur; avoid lag.|
+|power consumption|watts (W)|consider both average and max power consumptoin to avoid overload `vars` screen size, brightness, config|
 |heat (BTU)||BTU rating measures amt heat gen'ed by display. `var` power consump and install location
 |electircal requriements||`vars` voltage, amperage, frequency. assure they match the requirements of the power supply. voltage: 220 or 110 (220 needs custom work). |
 |ingress protection (IP) ratings||the level of protection system has against dust and water. especially for outdoors displays|
