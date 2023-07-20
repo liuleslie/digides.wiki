@@ -6,3 +6,22 @@ Glossaries
 - https://www.afterdawn.com/glossary/
 - https://www.rfwireless-world.com/Terminology/
 - https://www.youtube.com/@EEVblog/playlists
+
+---
+
+LL to do
+- color
+  - color models, color spaces, depth, and gamut
+  - accessible color palettes
+- type
+  - variable font axes
+  - vector v bitmap fonts
+  - readability (layout, measures)
+  - legibility (aliasing, hinting)
+- digital files
+  - sampling, compression
+  - raster v vector graphics
+- tech
+  - interaction: touch, gesture, sms, audio
+  - hardware/display: lcd, led, *projection*
+  - responsiveness, portability
