@@ -6,7 +6,10 @@ Glossaries
 - https://www.afterdawn.com/glossary/
 - https://www.rfwireless-world.com/Terminology/
 - https://www.youtube.com/@EEVblog/playlists
+
 - https://www.red-thread.com/blog/an-audio-visual-glossary-you-can-count-on/
+- https://cie-group.com/how-to-av/videos-and-blogs/av-terms
+
 
 ---
 
