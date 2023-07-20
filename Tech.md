@@ -2,20 +2,24 @@
 ### Touch
 **Overview**
 
+
+
 Often LCD, AMOLED, or OLED display.
 
 **How It Works**
 - Resistive: sensors detect physical presses down into the screen. Only sufficient pressure required. Doesn’t support multitouch. Durable but harder to read (glare) due to several layers. Cheap but sensitive to sharp objects.
 - Capacitive: used in commercial electronics. Detects anything that conducts electricity (e.g. skin). 
   - surface capacitance: sensors at the corners + thin evenly distributed film across the surface. Limited resolution, most often in industrial controls and koisks.
-  - projected capacitance (PCT [t = touch] / PCAP): a grid of sensor chips
+  - projected capacitance (PCT [t = touch] / PCAP): a grid of sensor chips.
 - Surface acoustic wave (SAW): ultrasonic wave detects finger position
 - Optical Imaging: infrared sensors detect changes in light along a retroreflective surface.
   - not often in commercial use (more industrial, for kiosks)
   - glass unnecessary, sensors in frame
   - cf. the [HP-150](https://en.wikipedia.org/wiki/HP-150) from Hewlett Packard (an early touchscreen) and the [Apollo 11](https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment) (retroreflection + triangulation)
 
-**Sources** >> [EEVblog 1346](https://youtu.be/qnZ9KfJNjRQ), [Wikipedia](https://en.wikipedia.org/wiki/Touchscreen), [Eizo](https://www.eizo.com/library/basics/basic_understanding_of_touch_panel/)
+For example, smartphones contain a layer of toughened glass over a projected capacitive touchscreen, which is overlaid atop an LCD (liquid crystal display) or OLED (organic light emitting diode) display. (OLED is the standard in most smartphones.)
+
+**Sources** >> [EEVblog 1346](https://youtu.be/qnZ9KfJNjRQ), [Wikipedia](https://en.wikipedia.org/wiki/Touchscreen), [Eizo](https://www.eizo.com/library/basics/basic_understanding_of_touch_panel/), [Branch Edu](https://youtu.be/cFvh7qM6LdA)
 
 ## Hardware
 
