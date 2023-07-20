@@ -22,7 +22,7 @@ where `P` is the pixel count of the physical display (px), `U` is the physical l
 
 **Pixel-perfect graphics.** When the pixel count in the content/digital media = the pixel count of the display. Whenever possible, use the native (physical) pixel count of the hardware to design at pixel-perfect scale.
 
-## Aspect ratios
+### Aspect ratios
 
 The proportional relationship between media dimensions. Notated in X:Y where X is the width and Y the height.
 
