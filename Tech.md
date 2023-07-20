@@ -32,11 +32,6 @@ For example, smartphones contain a layer of toughened glass over a projected cap
 
 ### LCD
 Liquid-crystal display.
-
-- watch list / later:
-  - https://www.youtube.com/watch?v=cFvh7qM6LdA&ab_channel=BranchEducation
-  - https://www.youtube.com/watch?v=00ihcJaAlHI&ab_channel=RoboticsKanti
-  - (EEVblog video!)
   
 
 ### LED
