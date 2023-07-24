@@ -1,7 +1,7 @@
 
 ## Hardware
 
-We are almost always using some flat-panel display (FPD). Volatile and static FPDs differ in the power needs of content: volatile FPDs requires pixels be periodically electronically refreshed to retain their state — the require power to display an image (e.g. an LCD screen). Static FPDs use materials with bistable color states and can retain content with power removed (e.g. an E-ink monitor).
+We are almost always using some [flat-panel display (FPD)](https://en.wikipedia.org/wiki/Flat-panel_display). Volatile and static FPDs differ in the power needs of content: volatile FPDs requires pixels be periodically electronically refreshed to retain their state — the require power to display an image (e.g. an LCD screen). Static FPDs use materials with bistable color states and can retain content with power removed (e.g. an E-ink monitor).
 
 | | LCD | LED | Projection |
 | -------- | --- | --- | ---------- |
