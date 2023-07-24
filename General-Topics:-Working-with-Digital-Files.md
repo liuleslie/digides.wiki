@@ -1,12 +1,9 @@
-### Analog <> Digital Units
-
-points, ems, ppi (dpi)
-
-### Sampling, Compression
-
-### Raster v. vector graphics
-
-(section that redirects to vector v. bitmap fonts)
+`next up`
+`### Analog <> Digital Units`
+`points, ems, ppi (dpi)`
+`### Raster v. vector graphics`
+`(section that redirects to vector v. bitmap fonts)`
+`Resolution, Compression, and Sampling`
 
 ### Working in Pixels
 
@@ -32,7 +29,10 @@ The proportional relationship between media dimensions. Notated in X:Y where X i
 
 Standard computer monitor and HDTV resolutions use square pixels.
 
-___
 
-Sources: [1](https://en.wikipedia.org/wiki/Device-independent_pixel), [2](https://www.afterdawn.com/glossary/term.cfm/resolution), [3](https://www.afterdawn.com/glossary/term.cfm/aspect_ratio), 
+Sources (to do: place where relevant): [1](https://en.wikipedia.org/wiki/Device-independent_pixel), [2](https://www.afterdawn.com/glossary/term.cfm/resolution), [3](https://www.afterdawn.com/glossary/term.cfm/aspect_ratio), 
 Also see: [1](https://www.gregoryschmidt.ca/writing/when-is-a-pixel-not-a-pixel-pixels-points-dps), [2](https://sebastien-gabriel.com/designers-guide-to-dpi/)
+
+### Misc./commit to discussing in type section?
+**Aliasing.** Distortion artifacts that emerge when representing a high-resolution image at a lower resolution. Anti-aliasing is a technique to minimize the distorted effect.
+
