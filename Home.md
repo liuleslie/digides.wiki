@@ -3,6 +3,7 @@ Welcome to the DigiDes Wiki! This wiki is a working document that collects all t
 ---
 
 Glossaries
+- https://www.pcmag.com/encyclopedia
 - https://www.afterdawn.com/glossary/
 - https://www.rfwireless-world.com/Terminology/
 - https://www.youtube.com/@EEVblog/playlists
