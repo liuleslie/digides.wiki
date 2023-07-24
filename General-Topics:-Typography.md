@@ -6,7 +6,9 @@
 
 **Type scales.** Aim for a modular scale. Using proportions and values from the typographic system to determine the amount of whitespace/padding/spacing between non-typographic elements helps reinforce the composition.
 
-Sources: [Brent Jackson, "Mathematical Web Typography." (2015)](https://jxnblk.com/blog/mathematical-web-typography/)
+Sources: 
+- [The Difference Between Em and Rem Units in CSS](https://www.geeksforgeeks.org/difference-between-em-and-rem-units-in-css/#)
+- [Brent Jackson, "Mathematical Web Typography." (2015)](https://jxnblk.com/blog/mathematical-web-typography/)
 
 for further reading: spatial design systems/modular scales https://web.archive.org/web/20230315022117/https://www.designsystems.com/space-grids-and-layouts/
 
