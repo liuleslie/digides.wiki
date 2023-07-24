@@ -92,3 +92,4 @@ Hardware > LED >
 ![a table comparing LED and LCD walls for (outdoor) digital signage displays.](https://blog.peerless-av.com/wp-content/uploads/2017/01/LED-vs-LCD-Chart.png)
 ![a table listing closest and optimal viewing distances of LED video walls at various pixel pitches.](https://blog.peerless-av.com/wp-content/uploads/2017/01/Viewing-Distance-Chart.png)
 - [Planar, 2018: optimal viewing distances determining pixel pitch](https://www.planar.com/blog/2018/2/23/what-is-pixel-pitch-and-why-does-it-matter/)
+- [Wikipedia, updated July 2023](https://en.wikipedia.org/wiki/Comparison_of_CRT,_LCD,_plasma,_and_OLED_displays)
