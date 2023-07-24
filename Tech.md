@@ -6,8 +6,11 @@ We are almost always using some flat-panel display (FPD). Volatile and static FP
 | | LCD | LED | Projection |
 | -------- | --- | --- | ---------- |
 | Common IX | touch (mobile, tablet, kiosk), remote control (TV) | touch (LED wall) | remote control, gesture/pose detection |
-| Common Applications | Indoors | Outdoors | Indoors |
-| Especial Limitations | Bezel, contrast/brightness | Pixel pitch | Throw, ambient light/enviro, projector resolution, projection surface |
+| Common Applications | Indoor | Outdoor | Indoor (excluding projection mapping) |
+| Especial Limitations | Screen gap/bezel, contrast/brightness, tile-ability | Pixel pitch | Throw, ambient light/enviro, projector resolution, projection surface |
+
+also see from [Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/):
+![a table comparing LED and LCD walls for (outdoor) digital signage displays.](https://blog.peerless-av.com/wp-content/uploads/2017/01/LED-vs-LCD-Chart.png)
 
 
 ### LCD (Liquid-crystal display)
@@ -32,7 +35,16 @@ Source: [CNET on LED-LCDs v. OLEDs, 2021](https://www.cnet.com/tech/home-enterta
 
 **Pixel Pitch.** AKA dot pitch, the distance, in mm, between the centers of two adjacent pixels. The lower the pitch, the finer/sharper the image and the higher the resolution. Generally, a smaller pitch correlates to a shorter optimal viewing distance. A smaller pitch is not a universal solution, however; consider how often the activation will be interacted with and viewed from afar v. up close. Also consider distance from grade/ground, ambient conditions, total surface area of the screen, neighboring/competing media, and brand presence. (Should be 1:1, square)
 
-**Luminance and Brightness.** We use both *lumens* and *nits* to measure quantities of light. The latter is specifically used for outdoors screen brightness, which is more intensive than indoors.
+**Luminance and Brightness.** We use both *lumens* and *nits* (1 nit = 1 candela/sq. m) to measure quantities of light.
+
+| Environment | Luminance requirements |
+| -- | -- |
+| Indoor | 800–1,500 nits |
+| Indoor in direct sunlight | 1,500–2,500 nits |
+| Outdoor | up to 5,000 nits |
+| Outdoor in direct sunlight | 5,000+ nits |
+
+Source: [Brian McClimans/Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/)
 
 |Consideration|Units of Measurement|Description/Variables|
 |--|--|--|
