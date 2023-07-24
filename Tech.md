@@ -6,11 +6,10 @@ We are almost always using some flat-panel display (FPD). Volatile and static FP
 | | LCD | LED | Projection |
 | -------- | --- | --- | ---------- |
 | Common IX | touch (mobile, tablet, kiosk), remote control (TV) | touch (LED wall) | remote control, gesture/pose detection |
-| Common Applications | Indoor | Outdoor | Indoor (excluding projection mapping) |
+| Common Applications | Indoor | More commonly, outdoors | Indoor (excluding projection mapping) |
 | Especial Limitations | Screen gap/bezel, contrast/brightness, tile-ability | Pixel pitch | Throw, ambient light/enviro, projector resolution, projection surface |
 
-also see from [Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/):
-![a table comparing LED and LCD walls for (outdoor) digital signage displays.](https://blog.peerless-av.com/wp-content/uploads/2017/01/LED-vs-LCD-Chart.png)
+Also see references section at the bottom of this page.
 
 
 ### LCD (Liquid-crystal display)
@@ -49,7 +48,7 @@ Source: [Brian McClimans/Peerless AV, 2017](https://blog.peerless-av.com/digital
 |Consideration|Units of Measurement|Description/Variables|
 |--|--|--|
 |minimum viewing distance|**ft** (**m**)|the distance at which the content remains clear without visual distortion. `Vars:` pitch, screen size|
-|brightness (luminance)|**nits** or **candela per square meter**, cd/m^2|A measure of light emitted; screen visibility in different environments|
+|brightness (luminance)|**nits** or **candela per square meter**, cd/m2|A measure of light emitted; screen visibility in different environments|
 |resolution (colloq.)||num pixels in display; clarity of image. full hd|
 |refresh rate|hertz (Hz)|number of frames per second. You want smoother images and reduced motion blur; avoid lag.|
 |power consumption|watts (W)|consider both average and max power consumptoin to avoid overload `vars` screen size, brightness, config|
@@ -58,14 +57,12 @@ Source: [Brian McClimans/Peerless AV, 2017](https://blog.peerless-av.com/digital
 |ingress protection (IP) ratings||the level of protection system has against dust and water. especially for outdoors displays|
 |type of LED wire used||copper wire LED v. gold wire LED. gold is pricier and offers better performance.|
 
-e.g. outside: 5000 NITS. 1000–2000 NITS indoors. (e.g. at home, 100 NITS)
-reso: number of pixels in display. 
+Source: [Key Code Media, 2023](https://youtu.be/YXLkV30TZk8)
 
-e.g., if sitting down/stationary, consider presence and immersion (how much of field of vision to occupy?) that the content requires.
-
+In the above table, resolution is the number of pixels in display. If sitting down/stationary, consider presence and immersion (how much of field of vision to occupy?) that the content requires.
 
 
-Sources: [1](https://www.onstagelighting.co.uk/lighting-equipment/stage-lighting-control/guide-to-pixel-mapping/), [2](https://www.planar.com/blog/2018/2/23/what-is-pixel-pitch-and-why-does-it-matter/), [3](https://youtu.be/Gnhv3WFnmH8), [4!!](https://youtu.be/YXLkV30TZk8), [5](https://en.wikipedia.org/wiki/Flat-panel_display#Common_types), [6](https://www.zdnet.com/home-and-office/home-entertainment/oled-vs-led-whats-the-difference-and-is-one-better-than-the-other/), [7: LEDs>brightness](https://www.doitvision.com/outdoor-led-screen-nits-lumens-brightness/)
+Sources: [1](https://www.onstagelighting.co.uk/lighting-equipment/stage-lighting-control/guide-to-pixel-mapping/), [2](https://www.planar.com/blog/2018/2/23/what-is-pixel-pitch-and-why-does-it-matter/), [3](https://youtu.be/Gnhv3WFnmH8), [5](https://en.wikipedia.org/wiki/Flat-panel_display#Common_types), [6](https://www.zdnet.com/home-and-office/home-entertainment/oled-vs-led-whats-the-difference-and-is-one-better-than-the-other/), [7: LEDs>brightness](https://www.doitvision.com/outdoor-led-screen-nits-lumens-brightness/)
 
 ## Interaction
 ### Touch
@@ -95,3 +92,10 @@ connecting via remote conference / PC / tablet / phone
 - types of tech/hardware: LCD screens, LED, Projection
 
 for each: how it works (common/industry applications), luminance & color vibrance, brightness, energy consumption, limitations/constraints (e.g. pitch, throw), common inputs/interaction modes)
+
+___
+
+## References
+Hardware > refer to [Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/):
+![a table comparing LED and LCD walls for (outdoor) digital signage displays.](https://blog.peerless-av.com/wp-content/uploads/2017/01/LED-vs-LCD-Chart.png)
+![a table listing closest and optimal viewing distances of LED video walls at various pixel pitches.](https://blog.peerless-av.com/wp-content/uploads/2017/01/Viewing-Distance-Chart.png)
