@@ -21,7 +21,7 @@ Also see references section at the bottom of this page.
 
 Both have similar refresh rates and lifespans. Energy consumption for OLEDs depends on the screen's brightness and for LCDs, the backlight setting. OLEDs *may* present more burn-in (image retention/ghost image remains on screen), which can be solved by varying the type of content displayed/avoiding showing a single static image for prolonged times.
 
-Source: [CNET on LED-LCDs v. OLEDs, 2021](https://www.cnet.com/tech/home-entertainment/led-lcd-vs-oled/), [CNET on OLED burn-in 2023](https://www.cnet.com/tech/home-entertainment/oled-burn-in-what-you-need-to-know-for-tvs-phones-and-more/)
+Source: [CNET on LED-LCDs v. OLEDs, 2021](https://www.cnet.com/tech/home-entertainment/led-lcd-vs-oled/), [CNET on OLED burn-in, 2023](https://www.cnet.com/tech/home-entertainment/oled-burn-in-what-you-need-to-know-for-tvs-phones-and-more/)
 
 (QLED, MicroLED and AMOLED tech are under development in an effort to lower the cost and bulk of screens and maximize surface area of display.)
 
@@ -84,18 +84,11 @@ For example, modern smartphone displays often comprise a layer of toughened glas
 
 ## Responsiveness / Portability
 connecting via remote conference / PC / tablet / phone
-
-## ROUGH STRUC
-
-- types of interaction: touch, gesture (camera) / pose detection, pointer (mouse/remote control), 
-  - excludes mouse interactions for now; focusing on more bodily ix
-- types of tech/hardware: LCD screens, LED, Projection
-
-for each: how it works (common/industry applications), luminance & color vibrance, brightness, energy consumption, limitations/constraints (e.g. pitch, throw), common inputs/interaction modes)
-
 ___
 
 ## References
-Hardware > refer to [Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/):
+Hardware > LED >
+- [Peerless AV, 2017](https://blog.peerless-av.com/digital-signage-basics-nits-brightness-led-vs-lcd-displays/):
 ![a table comparing LED and LCD walls for (outdoor) digital signage displays.](https://blog.peerless-av.com/wp-content/uploads/2017/01/LED-vs-LCD-Chart.png)
 ![a table listing closest and optimal viewing distances of LED video walls at various pixel pitches.](https://blog.peerless-av.com/wp-content/uploads/2017/01/Viewing-Distance-Chart.png)
+- [Planar, 2018: optimal viewing distances determining pixel pitch](https://www.planar.com/blog/2018/2/23/what-is-pixel-pitch-and-why-does-it-matter/)
