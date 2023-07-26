@@ -1,5 +1,19 @@
 ## Type Basics
+**Units.** Printed type is measured in *picas* and *points*, with horizontal spacing measured in *ems*, wherein an *em* is a proportional unit. One *em* is a distance equal to the type size (e.g. in 12 point type, one em is 12 points).
+
+A *pica* is a typographic unit that = 1/6", or 1/68 – 1/73'. There are 12 *points* in 1 pica (1pt = 1/72"). In Adobe applications represent them like so: `5p3` = 5 picas, 3 points (5.25 picas). In CSS, picas are referred to by `pc` and points `pt`.
+
+Sources:
+- [Robert Bringhurst, *The Elements of Typographic Style*, 25](https://www.are.na/block/3940096)
+- [Wikipedia, "Pica (typography)"](https://en.wikipedia.org/wiki/Pica_(typography))
+
+`(character counts <> measures: p29)`
 `Variable font axes: weight, width, style, etc.`
+
+**Numerals, Capitals, and Small Caps** Bringhurst recommends small caps for typefaces with fine features and small x-height and full caps otherwise. Genuine small caps are specially designed and not shrunken versions of full caps.
+
+Sources:
+- [Robert Bringhurst, *The Elements of Typographic Style*, 48](https://www.are.na/block/3940096)
 
 ## Digital Type
 **Type sizes on the web.** We may specify type sizes using absolute (fixed) units or relative (flexible) units. Relative units are scalable and help bolster responsive design. In CSS, an *em* (the term is derived from traditional metal [typesetting](https://en.wikipedia.org/wiki/Em_(typography))) is a unit of font size that is relative to the element's parent and compounds as the parent element's font size changes. For example, a `<p>` paragraph in an `<article>` may grow proportionally smaller based on the size of `<article>`. A *rem* (r for *root*) is based on the `font-size` of the root element, i.e. `<html>`. If `<html>`'s `font-size` is not specified, most browsers assign it a default value of 16 px.
@@ -25,6 +39,8 @@ Sources:
 - [TrueType Typography, "TrueType and Anti-Aliasing"](https://www.truetype-typography.com/ttalias.htm)
 - [TypeType, "Hinting"](https://typetype.org/hinting/)
 - [Wikipedia, "Font hinting"](https://en.wikipedia.org/wiki/Font_hinting)
+
+**Subpixel Rendering**. Another technique that is often combined with anti-aliasing and hinting to improve text legibility.
 
 `Readability: measures and paragraph spacing, zoning`
 `Legibility: (anti-)aliasing, font hinting`
