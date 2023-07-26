@@ -22,13 +22,13 @@ LL to do
   - accessible color palettes
 - type
   - variable font axes
-  - vector v bitmap fonts
+  - ~vector v bitmap fonts~
   - readability (layout, measures)
-  - legibility (aliasing, hinting)
+  - ~legibility (aliasing, hinting)~
 - digital files
   - sampling, compression
   - raster v vector graphics
 - tech
-  - interaction: touch, gesture, sms, audio
-  - hardware/display: lcd, led, *projection*
+  - interaction: ~touch~, gesture, sms, audio
+  - ~hardware/display: lcd, led,~ *projection*
   - responsiveness, portability
