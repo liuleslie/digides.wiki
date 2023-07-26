@@ -35,21 +35,21 @@ Sources:
 - Stroke fonts are specified by a series of lines.
 
 ## Applying & Testing Type
-**Anti-aliasing.** Anti-aliasing is a technique that minimizes the jagged effect (aliasing) of diagonal and curved lines in graphics (e.g. serifs) by shading the pixels affected. While anti-aliasing smooths out text, the legibility of the text is not guaranteed.
+**Anti-aliasing.** A technique that minimizes the jagged effect (aliasing) of diagonal and curved lines in graphics (e.g. serifs) by adding semi-transparent pixels to achieve an illusion of continuity. While anti-aliasing smooths out text, the legibility of the text is not guaranteed.
 
-**Font Hinting.** AKA instructing. A technique that adjusts the display of a font to line up with a rasterized grid. It can help maintain contrast, increase legibility, create spacing, and maintain a plain (uniform) text line. Especially needed for vector fonts.
+**Font hinting.** AKA instructing. A technique that involves determining which pixels to grayscale so that the font lines up with a rasterized grid. It can help maintain contrast, increase legibility, create spacing, and maintain a plain (uniform) text line. Especially needed for vector fonts.
 
 The TrueType Reference Manual suggests that for screen viewing, fonts should be readable at 9 points per em at 72 ppi, with especial attention to the font's cap height, x-height, and baseline.
 
+**Subpixel rendering**. Another technique for low DPI displays that is often combined with anti-aliasing and hinting to improve text legibility: because each pixel comprises 3 subpixels R, G, and B, turning on certain subpixels can improve perceived monitor resolution. Subpixel rendering relies on a perfectly aligned grid of pixels, which makes this an LCD FPD-exclusive technique.
+
 Sources: 
+- [Smashing Magazine, "The Ails of Typographic Anti-aliasing"](https://www.smashingmagazine.com/2009/11/the-ails-of-typographic-anti-aliasing/)
 - [TrueType Typography, "TrueType and Anti-Aliasing"](https://www.truetype-typography.com/ttalias.htm)
 - [TypeType, "Hinting"](https://typetype.org/hinting/)
 - [TrueType Typography, "Hinting"](https://www.truetype-typography.com/tthints.htm)
 - [Wikipedia, "Font hinting"](https://en.wikipedia.org/wiki/Font_hinting)
-
-**Subpixel Rendering**. Another technique for low DPI displays that is often combined with anti-aliasing and hinting to improve text legibility: because each pixel comprises 3 subpixels R, G, and B, turning on certain subpixels can help shift the image slightly and produce better results for reading.
-
-Source: [Wikipedia, "Subpixel rendering"](https://en.wikipedia.org/wiki/Subpixel_rendering)
+- [Wikipedia, "Subpixel rendering"](https://en.wikipedia.org/wiki/Subpixel_rendering)
 
 ## Further Reading
 - [Spatial Grids and Modular Layouts](https://web.archive.org/web/20230315022117/https://www.designsystems.com/space-grids-and-layouts/`)
