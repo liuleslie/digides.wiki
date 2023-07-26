@@ -7,16 +7,18 @@ Sources:
 - [Robert Bringhurst, *The Elements of Typographic Style*, 25](https://www.are.na/block/3940096)
 - [Wikipedia, "Pica (typography)"](https://en.wikipedia.org/wiki/Pica_(typography))
 
-`(character counts <> measures: p29)`
-`Variable font axes: weight, width, style, etc.`
-
-**Numerals, Capitals, and Small Caps** Bringhurst recommends small caps for typefaces with fine features and small x-height and full caps otherwise. Genuine small caps are specially designed and not shrunken versions of full caps.
+**Numerals, Capitals, and Small Caps.** Bringhurst recommends small caps for typefaces with fine features and small x-height and full caps otherwise. Genuine small caps are specially designed and not shrunken versions of full caps.
 
 Sources:
 - [Robert Bringhurst, *The Elements of Typographic Style*, 48](https://www.are.na/block/3940096)
 
+
+`(character counts <> measures: p29)`
+`Variable font axes: weight, width, style, etc.`
+
+
 ## Digital Type
-**Type sizes on the web.** We may specify type sizes using absolute (fixed) units or relative (flexible) units. Relative units are scalable and help bolster responsive design. In CSS, an *em* (the term is derived from traditional metal [typesetting](https://en.wikipedia.org/wiki/Em_(typography))) is a unit of font size that is relative to the element's parent and compounds as the parent element's font size changes. For example, a `<p>` paragraph in an `<article>` may grow proportionally smaller based on the size of `<article>`. A *rem* (r for *root*) is based on the `font-size` of the root element, i.e. `<html>`. If `<html>`'s `font-size` is not specified, most browsers assign it a default value of 16 px.
+**Type sizes on the web.** We may specify type sizes using absolute (fixed) units or relative (flexible) units. Relative units are scalable and help bolster responsive design. In CSS, an *em* is a unit of font size that is relative to the element's parent and compounds as the parent element's font size changes. For example, a `<p>` paragraph in an `<article>` may grow proportionally smaller based on the size of `<article>`. A *rem* (r for *root*) is based on the `font-size` of the root element, i.e. `<html>`. If `<html>`'s `font-size` is not specified, most browsers assign it a default value of 16 px.
 
 **Type scales.** Aim for a modular scale. Using proportions and values from the typographic system to determine the amount of whitespace/padding/spacing between non-typographic elements helps reinforce the composition.
 
@@ -24,9 +26,13 @@ Sources:
 - [The Difference Between Em and Rem Units in CSS](https://www.geeksforgeeks.org/difference-between-em-and-rem-units-in-css/#)
 - [Brent Jackson, "Mathematical Web Typography." (2015)](https://jxnblk.com/blog/mathematical-web-typography/)
 
-for further reading: spatial design systems/modular scales https://web.archive.org/web/20230315022117/https://www.designsystems.com/space-grids-and-layouts/
+**Computer Fonts.** Three main types, though we usually deal with the second:
 
-`Vector v. bitmap fonts.`
+- Bitmap (pixel, raster) fonts comprise a matrix of dots (i.e., pixels) that represent the image of each glyph in each face and size. Often for low-resolution displays.
+- Vector (outline) fonts are scalable and specified using Bézier curves that define the outline of each glyph.
+  - TrueType: a font system originated by Apple; quadratic Bézier curves describe glyphs.
+  - OpenType: developed by Microsoft and Adobe; OT fonts contain outlines in TrueType or CFF (compact font format), with a wide range of metadata.
+- Stroke fonts are specified by a series of lines.
 
 ## Applying & Testing Type
 **Anti-aliasing.** Anti-aliasing is a technique that minimizes the jagged effect (aliasing) of diagonal and curved lines in graphics (e.g. serifs) by shading the pixels affected. While anti-aliasing smooths out text, the legibility of the text is not guaranteed.
@@ -40,7 +46,12 @@ Sources:
 - [TypeType, "Hinting"](https://typetype.org/hinting/)
 - [Wikipedia, "Font hinting"](https://en.wikipedia.org/wiki/Font_hinting)
 
-**Subpixel Rendering**. Another technique that is often combined with anti-aliasing and hinting to improve text legibility.
+**Subpixel Rendering**. Another technique for low DPI displays that is often combined with anti-aliasing and hinting to improve text legibility: because each pixel comprises 3 subpixels R, G, and B, turning on certain subpixels can help shift the image slightly and produce better results for reading.
+
+Source: [Wikipedia, "Subpixel rendering"](https://en.wikipedia.org/wiki/Subpixel_rendering)
+
+## Further Reading
+- [Spatial Grids and Modular Layouts](https://web.archive.org/web/20230315022117/https://www.designsystems.com/space-grids-and-layouts/`)
+- [TrueType Typography, "Hinting"](https://www.truetype-typography.com/tthints.htm)
 
 `Readability: measures and paragraph spacing, zoning`
-`Legibility: (anti-)aliasing, font hinting`
