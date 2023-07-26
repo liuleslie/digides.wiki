@@ -15,5 +15,13 @@ for further reading: spatial design systems/modular scales https://web.archive.o
 `Vector v. bitmap fonts.`
 
 ## Applying & Testing Type
+**Anti-aliasing.** Anti-aliasing is a technique that minimizes the jagged effect (aliasing) of diagonal and curved lines in graphics (e.g. serifs) by shading the pixels affected. While anti-aliasing smooths out text, the legibility of the text is not guaranteed.
+
+**Font Hinting.** AKA instructing. A technique that adjusts the display of a font to line up with a rasterized grid. It can help maintain contrast, increase legibility, create spacing, and maintain a plain (uniform) text line.
+
+The TrueType Reference Manual suggests that for screen viewing, fonts should be readable at 9 points per em at 72 ppi, with especial attention to the font's cap height, x-height, and baseline.
+
+Sources: [TrueType Typography, "TrueType and Anti-Aliasing"](https://www.truetype-typography.com/ttalias.htm), [TypeType, "Hinting"](https://typetype.org/hinting/), [Wikipedia, "Font hinting"](https://en.wikipedia.org/wiki/Font_hinting)
+
 `Readability: measures and paragraph spacing, zoning`
 `Legibility: (anti-)aliasing, font hinting`
