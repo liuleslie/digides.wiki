@@ -2,7 +2,7 @@ Welcome to the DigiDes Wiki! This wiki is a working document that collects all t
 
 ---
 
-Glossaries
+General AV/Electronics Glossaries
 - https://www.pcmag.com/encyclopedia
 - https://www.afterdawn.com/glossary/
 - https://www.rfwireless-world.com/Terminology/
@@ -11,6 +11,8 @@ Glossaries
 - https://www.red-thread.com/blog/an-audio-visual-glossary-you-can-count-on/
 - https://cie-group.com/how-to-av/videos-and-blogs/av-terms
 
+Type Nerdery
+- https://www.truetype-typography.com/links.htm
 
 ---
 
