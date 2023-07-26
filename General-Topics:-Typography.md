@@ -44,7 +44,7 @@ The TrueType Reference Manual suggests that for screen viewing, fonts should be 
 **Subpixel rendering**. Another technique for low DPI displays that is often combined with anti-aliasing and hinting to improve text legibility: because each pixel comprises 3 subpixels R, G, and B, turning on certain subpixels can improve perceived monitor resolution. Subpixel rendering relies on a perfectly aligned grid of pixels, which makes this an LCD FPD-exclusive technique.
 
 Sources: 
-- [Smashing Magazine, "The Ails of Typographic Anti-aliasing" (2019)](https://www.smashingmagazine.com/2009/11/the-ails-of-typographic-anti-aliasing/)
+- [Smashing Magazine, "The Ails of Typographic Anti-aliasing" (2009)](https://www.smashingmagazine.com/2009/11/the-ails-of-typographic-anti-aliasing/)
 - [TrueType Typography, "TrueType and Anti-Aliasing"](https://www.truetype-typography.com/ttalias.htm)
 - [TypeType, "Hinting"](https://typetype.org/hinting/)
 - [TrueType Typography, "Hinting"](https://www.truetype-typography.com/tthints.htm)
