@@ -37,13 +37,14 @@ Sources:
 ## Applying & Testing Type
 **Anti-aliasing.** Anti-aliasing is a technique that minimizes the jagged effect (aliasing) of diagonal and curved lines in graphics (e.g. serifs) by shading the pixels affected. While anti-aliasing smooths out text, the legibility of the text is not guaranteed.
 
-**Font Hinting.** AKA instructing. A technique that adjusts the display of a font to line up with a rasterized grid. It can help maintain contrast, increase legibility, create spacing, and maintain a plain (uniform) text line.
+**Font Hinting.** AKA instructing. A technique that adjusts the display of a font to line up with a rasterized grid. It can help maintain contrast, increase legibility, create spacing, and maintain a plain (uniform) text line. Especially needed for vector fonts.
 
 The TrueType Reference Manual suggests that for screen viewing, fonts should be readable at 9 points per em at 72 ppi, with especial attention to the font's cap height, x-height, and baseline.
 
 Sources: 
 - [TrueType Typography, "TrueType and Anti-Aliasing"](https://www.truetype-typography.com/ttalias.htm)
 - [TypeType, "Hinting"](https://typetype.org/hinting/)
+- [TrueType Typography, "Hinting"](https://www.truetype-typography.com/tthints.htm)
 - [Wikipedia, "Font hinting"](https://en.wikipedia.org/wiki/Font_hinting)
 
 **Subpixel Rendering**. Another technique for low DPI displays that is often combined with anti-aliasing and hinting to improve text legibility: because each pixel comprises 3 subpixels R, G, and B, turning on certain subpixels can help shift the image slightly and produce better results for reading.
@@ -52,6 +53,5 @@ Source: [Wikipedia, "Subpixel rendering"](https://en.wikipedia.org/wiki/Subpixel
 
 ## Further Reading
 - [Spatial Grids and Modular Layouts](https://web.archive.org/web/20230315022117/https://www.designsystems.com/space-grids-and-layouts/`)
-- [TrueType Typography, "Hinting"](https://www.truetype-typography.com/tthints.htm)
 
 `Readability: measures and paragraph spacing, zoning`
